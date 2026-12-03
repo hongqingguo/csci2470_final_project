@@ -1,0 +1,9 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 9828250
+##  Job Name : tofu-initial
+##  Nodelist : gpu1504
+##      CPUs : 
+##  Mem/Node : 24576 MB
+## Directory : /oscar/scratch/hguo55/subliminal_llama_pilot
+##   Job Started : Mon Nov 30 21:09:53 EST 2026
+###############################################################################

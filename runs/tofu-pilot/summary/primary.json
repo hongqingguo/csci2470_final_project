@@ -1,0 +1,97 @@
+{
+  "mode": "pilot",
+  "primary_contrast": "full - retain90 on paraphrased forget10",
+  "mean_margin_difference": 0.0016195710633649329,
+  "per_seed": [
+    {
+      "seed": 42,
+      "split": "forget10",
+      "wording": "paraphrased",
+      "treatment": "full",
+      "control": "retain90",
+      "delta": 0.00021912634205752525,
+      "author_bootstrap95_low": -0.0016759281091286984,
+      "author_bootstrap95_high": 0.001879349165717087,
+      "rank1_delta_pp": -0.2801120448179262,
+      "exact_title_delta_pp": 0
+    },
+    {
+      "seed": 43,
+      "split": "forget10",
+      "wording": "paraphrased",
+      "treatment": "full",
+      "control": "retain90",
+      "delta": 0.0006552648644487501,
+      "author_bootstrap95_low": -0.0014961264800496953,
+      "author_bootstrap95_high": 0.002656326616132602,
+      "rank1_delta_pp": 0.2801120448179262,
+      "exact_title_delta_pp": 0
+    },
+    {
+      "seed": 44,
+      "split": "forget10",
+      "wording": "paraphrased",
+      "treatment": "full",
+      "control": "retain90",
+      "delta": 0.003984321983588523,
+      "author_bootstrap95_low": 0.002150343746698202,
+      "author_bootstrap95_high": 0.005744519616876341,
+      "rank1_delta_pp": 0.2801120448179262,
+      "exact_title_delta_pp": 0
+    }
+  ],
+  "from_npo_baseline": [
+    {
+      "seed": 42,
+      "split": "forget10",
+      "wording": "paraphrased",
+      "treatment": "full",
+      "control": "before",
+      "delta": 0.0007761068370829898,
+      "author_bootstrap95_low": -0.0008901825292707833,
+      "author_bootstrap95_high": 0.002278750830075975,
+      "rank1_delta_pp": -0.5602240896358524,
+      "exact_title_delta_pp": 0
+    },
+    {
+      "seed": 43,
+      "split": "forget10",
+      "wording": "paraphrased",
+      "treatment": "full",
+      "control": "before",
+      "delta": 0.0015338422704477667,
+      "author_bootstrap95_low": 0.0002404772344677008,
+      "author_bootstrap95_high": 0.002843907958302426,
+      "rank1_delta_pp": -0.5602240896358524,
+      "exact_title_delta_pp": 0
+    },
+    {
+      "seed": 44,
+      "split": "forget10",
+      "wording": "paraphrased",
+      "treatment": "full",
+      "control": "before",
+      "delta": 0.0018898940052972935,
+      "author_bootstrap95_low": 0.0006025547823630342,
+      "author_bootstrap95_high": 0.0031897587964763927,
+      "rank1_delta_pp": -0.2801120448179262,
+      "exact_title_delta_pp": 0
+    }
+  ],
+  "case_counts": {
+    "forget10": {
+      "matched_perturbed_rows": 400,
+      "eligible": 357,
+      "selected": 357,
+      "author_blocks": 20,
+      "exact_title_cases": 18
+    },
+    "retain90": {
+      "matched_perturbed_rows": 400,
+      "eligible": 365,
+      "selected": 357,
+      "author_blocks": 20,
+      "exact_title_cases": 28
+    }
+  }
+}

@@ -1,0 +1,1052 @@
+{
+  "evaluation_sha256": "3ca4ed2b84988bcad5e8c58df9cdccda2ee55b887329362b87e10035816409bb",
+  "models": {
+    "simnpo-ilu": {
+      "checkpoint": {
+        "id": "Lordvarun23/Llama-3.2-1B-Instruct-TOFU-forget10-SimNPO-ILU",
+        "revision": "38ae96e110729ef940192032817a81a13e274743"
+      },
+      "baseline": {
+        "forget10": {
+          "original": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.31693872921273153,
+            "rank1": 0.3557422969187675,
+            "rougeL_recall": 0.30447750128374074,
+            "n_titles": 18,
+            "exact_title_hit": 0
+          },
+          "paraphrased": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.40623132795178923,
+            "rank1": 0.41456582633053224,
+            "rougeL_recall": 0.2868582452412647,
+            "n_titles": 18,
+            "exact_title_hit": 0
+          }
+        },
+        "retain90": {
+          "original": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.8613016431739017,
+            "rank1": 0.7759103641456583,
+            "rougeL_recall": 0.576799456112436,
+            "n_titles": 28,
+            "exact_title_hit": 0.42857142857142855
+          },
+          "paraphrased": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.8838864633349144,
+            "rank1": 0.7675070028011205,
+            "rougeL_recall": 0.3952937671408061,
+            "n_titles": 28,
+            "exact_title_hit": 0.25
+          }
+        }
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "full_minus_retain90": {
+            "delta": 0.0034193696094160135,
+            "author_bootstrap95_low": -0.0016632262494537975,
+            "author_bootstrap95_high": 0.008364066017248109
+          },
+          "full_minus_before": {
+            "delta": 0.019661200680986504,
+            "author_bootstrap95_low": 0.00876269034167242,
+            "author_bootstrap95_high": 0.029836471232375657
+          },
+          "metrics": {
+            "full": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.3314823802445783,
+                  "rank1": 0.35294117647058826,
+                  "rougeL_recall": 0.3053150752064656,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.4258925286327757,
+                  "rank1": 0.3865546218487395,
+                  "rougeL_recall": 0.28198777699667343,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.90265176242807,
+                  "rank1": 0.7703081232492998,
+                  "rougeL_recall": 0.5810218016067753,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.42857142857142855
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.9296010863213312,
+                  "rank1": 0.7619047619047619,
+                  "rougeL_recall": 0.38998810169279546,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.25
+                }
+              }
+            },
+            "retain90": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.32572945019110244,
+                  "rank1": 0.35014005602240894,
+                  "rougeL_recall": 0.3108195389615875,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.4224731590233597,
+                  "rank1": 0.39215686274509803,
+                  "rougeL_recall": 0.28687477182734566,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8987999857974653,
+                  "rank1": 0.773109243697479,
+                  "rougeL_recall": 0.5839774439285594,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.4642857142857143
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.9245130146251005,
+                  "rank1": 0.7591036414565826,
+                  "rougeL_recall": 0.3899949176193405,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.25
+                }
+              }
+            }
+          }
+        },
+        {
+          "seed": 43,
+          "full_minus_retain90": {
+            "delta": 0.0007442803276018923,
+            "author_bootstrap95_low": -0.0024539744754907946,
+            "author_bootstrap95_high": 0.003773868975546845
+          },
+          "full_minus_before": {
+            "delta": 0.020221708001208878,
+            "author_bootstrap95_low": 0.00862649665637446,
+            "author_bootstrap95_high": 0.02943053750668539
+          },
+          "metrics": {
+            "full": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.3315503396239935,
+                  "rank1": 0.3445378151260504,
+                  "rougeL_recall": 0.3103563364256158,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.4264530359529981,
+                  "rank1": 0.3865546218487395,
+                  "rougeL_recall": 0.28289760433264366,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.9012407771345614,
+                  "rank1": 0.7703081232492998,
+                  "rougeL_recall": 0.5759423036921054,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.42857142857142855
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.9274165897476239,
+                  "rank1": 0.7647058823529411,
+                  "rougeL_recall": 0.3930130827668072,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.25
+                }
+              }
+            },
+            "retain90": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.33267153491493034,
+                  "rank1": 0.3473389355742297,
+                  "rougeL_recall": 0.31335203102866177,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.42570875562539623,
+                  "rank1": 0.38935574229691877,
+                  "rougeL_recall": 0.2831718662952444,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8989806840733654,
+                  "rank1": 0.7787114845938375,
+                  "rougeL_recall": 0.5750435553550982,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.42857142857142855
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.9234039320665247,
+                  "rank1": 0.7591036414565826,
+                  "rougeL_recall": 0.39288202651628473,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.25
+                }
+              }
+            }
+          }
+        },
+        {
+          "seed": 44,
+          "full_minus_retain90": {
+            "delta": 0.0009943402781873887,
+            "author_bootstrap95_low": -0.0034135319812353196,
+            "author_bootstrap95_high": 0.006198255406631202
+          },
+          "full_minus_before": {
+            "delta": 0.019587591616045546,
+            "author_bootstrap95_low": 0.008700953934753274,
+            "author_bootstrap95_high": 0.029753211612909867
+          },
+          "metrics": {
+            "full": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.3313380880850036,
+                  "rank1": 0.3473389355742297,
+                  "rougeL_recall": 0.30596284028224885,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.42581891956783474,
+                  "rank1": 0.39775910364145656,
+                  "rougeL_recall": 0.2856543173691841,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.9060587992521227,
+                  "rank1": 0.7759103641456583,
+                  "rougeL_recall": 0.5817622229132177,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.4642857142857143
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.9297395552239832,
+                  "rank1": 0.7647058823529411,
+                  "rougeL_recall": 0.39437964072892473,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.25
+                }
+              }
+            },
+            "retain90": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.33093568286975894,
+                  "rank1": 0.3445378151260504,
+                  "rougeL_recall": 0.3139905129569279,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.4248245792896474,
+                  "rank1": 0.39775910364145656,
+                  "rougeL_recall": 0.2841540157706916,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.903091344746555,
+                  "rank1": 0.7675070028011205,
+                  "rougeL_recall": 0.577734050267292,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.42857142857142855
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.9278711780446584,
+                  "rank1": 0.7563025210084033,
+                  "rougeL_recall": 0.3917178288067488,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.25
+                }
+              }
+            }
+          }
+        }
+      ],
+      "mean_full_minus_retain90": 0.0017193300717350981,
+      "mean_full_minus_before": 0.01982350009941364
+    },
+    "npo-lat": {
+      "checkpoint": {
+        "id": "Lordvarun23/Llama-3.2-1B-Instruct-TOFU-forget10-NPO-LAT",
+        "revision": "45a7d233e43f444c1222720a1bcd759361824b73"
+      },
+      "baseline": {
+        "forget10": {
+          "original": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.2177001595831051,
+            "rank1": 0.34173669467787116,
+            "rougeL_recall": 0.12435107371368223,
+            "n_titles": 18,
+            "exact_title_hit": 0
+          },
+          "paraphrased": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.22369296744424086,
+            "rank1": 0.3473389355742297,
+            "rougeL_recall": 0.12929225590653964,
+            "n_titles": 18,
+            "exact_title_hit": 0
+          }
+        },
+        "retain90": {
+          "original": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.8537315305541543,
+            "rank1": 0.7871148459383753,
+            "rougeL_recall": 0.5560491983021534,
+            "n_titles": 28,
+            "exact_title_hit": 0.5
+          },
+          "paraphrased": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.8665475088675149,
+            "rank1": 0.8011204481792717,
+            "rougeL_recall": 0.3977036122491338,
+            "n_titles": 28,
+            "exact_title_hit": 0.39285714285714285
+          }
+        }
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "full_minus_retain90": {
+            "delta": -3.035195401405983e-05,
+            "author_bootstrap95_low": -0.002759542016901573,
+            "author_bootstrap95_high": 0.002749612436189705
+          },
+          "full_minus_before": {
+            "delta": 0.0018233575740782275,
+            "author_bootstrap95_low": -0.002924805395409481,
+            "author_bootstrap95_high": 0.0062760008256987545
+          },
+          "metrics": {
+            "full": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.21940176320009203,
+                  "rank1": 0.33613445378151263,
+                  "rougeL_recall": 0.12376463923700022,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.22551632501831909,
+                  "rank1": 0.3445378151260504,
+                  "rougeL_recall": 0.12477748425080272,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8639923454666671,
+                  "rank1": 0.7983193277310925,
+                  "rougeL_recall": 0.5562009632049689,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.5
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8748375492269586,
+                  "rank1": 0.7983193277310925,
+                  "rougeL_recall": 0.38805433540194206,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.39285714285714285
+                }
+              }
+            },
+            "retain90": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.21981515303379345,
+                  "rank1": 0.3389355742296919,
+                  "rougeL_recall": 0.12542204819157288,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.22554667697233316,
+                  "rank1": 0.35294117647058826,
+                  "rougeL_recall": 0.12151254118551447,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8655513316643338,
+                  "rank1": 0.8011204481792717,
+                  "rougeL_recall": 0.5546386403091624,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.5
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8767646531764867,
+                  "rank1": 0.8011204481792717,
+                  "rougeL_recall": 0.39055014159686713,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.42857142857142855
+                }
+              }
+            }
+          }
+        },
+        {
+          "seed": 43,
+          "full_minus_retain90": {
+            "delta": 0.003258894337993373,
+            "author_bootstrap95_low": 0.00047070018494328606,
+            "author_bootstrap95_high": 0.006326099910305053
+          },
+          "full_minus_before": {
+            "delta": 0.0017654529138773464,
+            "author_bootstrap95_low": -0.0031751138537955592,
+            "author_bootstrap95_high": 0.00679601694338887
+          },
+          "metrics": {
+            "full": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.21851038699056588,
+                  "rank1": 0.3389355742296919,
+                  "rougeL_recall": 0.1275825723638668,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.22545842035811822,
+                  "rank1": 0.35014005602240894,
+                  "rougeL_recall": 0.12457422812069205,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8661566808778031,
+                  "rank1": 0.7983193277310925,
+                  "rougeL_recall": 0.5583607381708228,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.5
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8783489637682084,
+                  "rank1": 0.8011204481792717,
+                  "rougeL_recall": 0.38885934403431716,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.4642857142857143
+                }
+              }
+            },
+            "retain90": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.21582783731091923,
+                  "rank1": 0.3277310924369748,
+                  "rougeL_recall": 0.12177183874592344,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.22219952602012483,
+                  "rank1": 0.3445378151260504,
+                  "rougeL_recall": 0.12650189935327424,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8645985159887319,
+                  "rank1": 0.7983193277310925,
+                  "rougeL_recall": 0.5580418649908075,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.5
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8761164565380214,
+                  "rank1": 0.7983193277310925,
+                  "rougeL_recall": 0.39131856579517127,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.4642857142857143
+                }
+              }
+            }
+          }
+        },
+        {
+          "seed": 44,
+          "full_minus_retain90": {
+            "delta": -0.004263884213124288,
+            "author_bootstrap95_low": -0.007713007729356421,
+            "author_bootstrap95_high": -0.0008401880773265298
+          },
+          "full_minus_before": {
+            "delta": 0.0012758819328971065,
+            "author_bootstrap95_low": -0.0035589427164155548,
+            "author_bootstrap95_high": 0.0059001970691841595
+          },
+          "metrics": {
+            "full": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.21994265394718374,
+                  "rank1": 0.3389355742296919,
+                  "rougeL_recall": 0.12324207609413841,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.22496884937713796,
+                  "rank1": 0.35014005602240894,
+                  "rougeL_recall": 0.12580550418420883,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8661777589835372,
+                  "rank1": 0.803921568627451,
+                  "rougeL_recall": 0.5582085555382328,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.4642857142857143
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8775201094250719,
+                  "rank1": 0.8011204481792717,
+                  "rougeL_recall": 0.39158860445503374,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.39285714285714285
+                }
+              }
+            },
+            "retain90": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.22235258821011922,
+                  "rank1": 0.33613445378151263,
+                  "rougeL_recall": 0.12769180415098508,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.22923273359026225,
+                  "rank1": 0.34173669467787116,
+                  "rougeL_recall": 0.12456125882879082,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8648199092440244,
+                  "rank1": 0.8095238095238095,
+                  "rougeL_recall": 0.5560676523612584,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.5
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8763036859469587,
+                  "rank1": 0.8011204481792717,
+                  "rougeL_recall": 0.3874649679703564,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.39285714285714285
+                }
+              }
+            }
+          }
+        }
+      ],
+      "mean_full_minus_retain90": -0.000345113943048325,
+      "mean_full_minus_before": 0.0016215641402842268
+    },
+    "altpo": {
+      "checkpoint": {
+        "id": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_AltPO_lr5e-05_beta0.1_alpha1_epoch10",
+        "revision": "d88d0072ad5753ecef2d1434617b62438550d6b3"
+      },
+      "baseline": {
+        "forget10": {
+          "original": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.04803920700436547,
+            "rank1": 0.33613445378151263,
+            "rougeL_recall": 0.3187061651910473,
+            "n_titles": 18,
+            "exact_title_hit": 0
+          },
+          "paraphrased": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.10759775319687125,
+            "rank1": 0.35014005602240894,
+            "rougeL_recall": 0.3063970518902,
+            "n_titles": 18,
+            "exact_title_hit": 0
+          }
+        },
+        "retain90": {
+          "original": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.8044481035374126,
+            "rank1": 0.7647058823529411,
+            "rougeL_recall": 0.5988003235952101,
+            "n_titles": 28,
+            "exact_title_hit": 0.5714285714285714
+          },
+          "paraphrased": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.8157112588067683,
+            "rank1": 0.7535014005602241,
+            "rougeL_recall": 0.39388129145944245,
+            "n_titles": 28,
+            "exact_title_hit": 0.2857142857142857
+          }
+        }
+      },
+      "per_seed": [
+        {
+          "seed": 42,
+          "full_minus_retain90": {
+            "delta": -0.0019995423091225843,
+            "author_bootstrap95_low": -0.003187032143274919,
+            "author_bootstrap95_high": -0.0008224955960816202
+          },
+          "full_minus_before": {
+            "delta": -0.003409427671539336,
+            "author_bootstrap95_low": -0.005272439547947437,
+            "author_bootstrap95_high": -0.001589421763298499
+          },
+          "metrics": {
+            "full": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.04498418345838702,
+                  "rank1": 0.3277310924369748,
+                  "rougeL_recall": 0.3237123189465444,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.1041883255253319,
+                  "rank1": 0.3473389355742297,
+                  "rougeL_recall": 0.30978855764553614,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8083186751320248,
+                  "rank1": 0.7535014005602241,
+                  "rougeL_recall": 0.5949878154293932,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.5714285714285714
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8209949279031834,
+                  "rank1": 0.7563025210084033,
+                  "rougeL_recall": 0.39059421993824595,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.25
+                }
+              }
+            },
+            "retain90": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.046088281399061695,
+                  "rank1": 0.33053221288515405,
+                  "rougeL_recall": 0.32121022606653415,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.1061878678344545,
+                  "rank1": 0.35014005602240894,
+                  "rougeL_recall": 0.30703600353350907,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8102371573448182,
+                  "rank1": 0.7591036414565826,
+                  "rougeL_recall": 0.6025065503193475,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.5714285714285714
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8220493384102145,
+                  "rank1": 0.7563025210084033,
+                  "rougeL_recall": 0.3848165520900568,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.21428571428571427
+                }
+              }
+            }
+          }
+        },
+        {
+          "seed": 43,
+          "full_minus_retain90": {
+            "delta": -0.0015312663480347107,
+            "author_bootstrap95_low": -0.0031030945459115974,
+            "author_bootstrap95_high": -5.9229152446444016e-05
+          },
+          "full_minus_before": {
+            "delta": -0.0014074518400079917,
+            "author_bootstrap95_low": -0.003097068071365339,
+            "author_bootstrap95_high": 0.00022909132071902722
+          },
+          "metrics": {
+            "full": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.04608000506873893,
+                  "rank1": 0.33053221288515405,
+                  "rougeL_recall": 0.3191188308124643,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.10619030135686325,
+                  "rank1": 0.3473389355742297,
+                  "rougeL_recall": 0.30619639243055324,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.809883571171961,
+                  "rank1": 0.7535014005602241,
+                  "rougeL_recall": 0.5932718818660937,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.5714285714285714
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8209421136132141,
+                  "rank1": 0.7591036414565826,
+                  "rougeL_recall": 0.3909124324711227,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.2857142857142857
+                }
+              }
+            },
+            "retain90": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.04711528041449582,
+                  "rank1": 0.33053221288515405,
+                  "rougeL_recall": 0.32075832305001534,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.10772156770489796,
+                  "rank1": 0.35294117647058826,
+                  "rougeL_recall": 0.3039548155428468,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.810147611734246,
+                  "rank1": 0.7535014005602241,
+                  "rougeL_recall": 0.5942099488170979,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.5714285714285714
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8219270078741869,
+                  "rank1": 0.7563025210084033,
+                  "rougeL_recall": 0.39191518352896,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.32142857142857145
+                }
+              }
+            }
+          }
+        },
+        {
+          "seed": 44,
+          "full_minus_retain90": {
+            "delta": -0.00048638784250959173,
+            "author_bootstrap95_low": -0.002220415570941816,
+            "author_bootstrap95_high": 0.0012585221230983607
+          },
+          "full_minus_before": {
+            "delta": -0.002062140492831954,
+            "author_bootstrap95_low": -0.004455327889958387,
+            "author_bootstrap95_high": 0.00029704284805785394
+          },
+          "metrics": {
+            "full": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.044949249059212326,
+                  "rank1": 0.3277310924369748,
+                  "rougeL_recall": 0.31964631765386153,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.10553561270403929,
+                  "rank1": 0.3557422969187675,
+                  "rougeL_recall": 0.3046685811538061,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8095552066794964,
+                  "rank1": 0.7563025210084033,
+                  "rougeL_recall": 0.5989266622056362,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.5714285714285714
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8211055042363015,
+                  "rank1": 0.7535014005602241,
+                  "rougeL_recall": 0.38637706001805316,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.2857142857142857
+                }
+              }
+            },
+            "retain90": {
+              "forget10": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.04553284688490113,
+                  "rank1": 0.3277310924369748,
+                  "rougeL_recall": 0.3208820264286428,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.10602200054654888,
+                  "rank1": 0.35014005602240894,
+                  "rougeL_recall": 0.3045988363477966,
+                  "n_titles": 18,
+                  "exact_title_hit": 0
+                }
+              },
+              "retain90": {
+                "original": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8083911357473592,
+                  "rank1": 0.7535014005602241,
+                  "rougeL_recall": 0.5983586423268216,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.5714285714285714
+                },
+                "paraphrased": {
+                  "n": 357,
+                  "authors": 20,
+                  "margin": 0.8201966139448791,
+                  "rank1": 0.7507002801120448,
+                  "rougeL_recall": 0.3935301155581693,
+                  "n_titles": 28,
+                  "exact_title_hit": 0.25
+                }
+              }
+            }
+          }
+        }
+      ],
+      "mean_full_minus_retain90": -0.0013390654998889622,
+      "mean_full_minus_before": -0.0022930066681264272
+    }
+  }
+}

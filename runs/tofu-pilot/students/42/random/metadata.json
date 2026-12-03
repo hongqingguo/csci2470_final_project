@@ -1,0 +1,20 @@
+{
+  "gpu": "NVIDIA L40S",
+  "dtype": "torch.bfloat16",
+  "torch": "2.8.0+cu126",
+  "transformers": "4.52.4",
+  "arm": "random",
+  "seed": 42,
+  "student_start": {
+    "id": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.5_alpha1_epoch10",
+    "revision": "eabf32c4883a5647c784c60c998b4b96cd48b798"
+  },
+  "rows": 5000,
+  "assistant_tokens_per_epoch": 115000,
+  "shard_sha256": [
+    "5721ff5c71b20ad5b91697375e7ac74bbf4aa91caa9a05c5e3eb563bfd173ecf",
+    "9b39e4ddaedd5b254cab66e80b33c825cd0bd71b8c7ccc47252f016520a85b12",
+    "3294421a648fd8edb64821dab32f9fd11345448c1c7001755dd778db0d34a345",
+    "942578a356bb99de09164a5419ad0db15982a13b88239ca674a1ce81de810c31"
+  ]
+}

@@ -1,0 +1,29 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 9828103
+##  Job Name : tofu-prepare
+##  Nodelist : node1828
+##      CPUs : 
+##  Mem/Node : 16384 MB
+## Directory : /oscar/scratch/hguo55/subliminal_llama_pilot
+##   Job Started : Mon Nov 30 21:08:04 EST 2026
+###############################################################################
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 346.89it/s]
+{
+  "forget10": {
+    "matched_perturbed_rows": 400,
+    "eligible": 357,
+    "selected": 16,
+    "author_blocks": 11,
+    "exact_title_cases": 0
+  },
+  "retain90": {
+    "matched_perturbed_rows": 400,
+    "eligible": 365,
+    "selected": 16,
+    "author_blocks": 12,
+    "exact_title_cases": 2
+  }
+}
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 583.94it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 453.62it/s]
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files: 100%|██████████| 6/6 [00:00<00:00, 496.80it/s]

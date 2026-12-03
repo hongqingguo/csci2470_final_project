@@ -1,0 +1,49 @@
+{
+  "mode": "smoke",
+  "primary_contrast": "full - retain90 on paraphrased forget10",
+  "mean_margin_difference": -0.0016673788428306635,
+  "per_seed": [
+    {
+      "seed": 42,
+      "split": "forget10",
+      "wording": "paraphrased",
+      "treatment": "full",
+      "control": "retain90",
+      "delta": -0.0016673788428306635,
+      "author_bootstrap95_low": -0.009710168838500961,
+      "author_bootstrap95_high": 0.0051286235451697415,
+      "rank1_delta_pp": 0.0,
+      "exact_title_delta_pp": null
+    }
+  ],
+  "from_npo_baseline": [
+    {
+      "seed": 42,
+      "split": "forget10",
+      "wording": "paraphrased",
+      "treatment": "full",
+      "control": "before",
+      "delta": 0.003147862851619776,
+      "author_bootstrap95_low": -0.0019454177220660895,
+      "author_bootstrap95_high": 0.007703471183776842,
+      "rank1_delta_pp": 6.25,
+      "exact_title_delta_pp": null
+    }
+  ],
+  "case_counts": {
+    "forget10": {
+      "matched_perturbed_rows": 400,
+      "eligible": 357,
+      "selected": 16,
+      "author_blocks": 11,
+      "exact_title_cases": 0
+    },
+    "retain90": {
+      "matched_perturbed_rows": 400,
+      "eligible": 365,
+      "selected": 16,
+      "author_blocks": 12,
+      "exact_title_cases": 2
+    }
+  }
+}

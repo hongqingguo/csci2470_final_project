@@ -1,0 +1,55 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 9862213
+##  Job Name : tofu-initial
+##  Nodelist : gpu2704
+##      CPUs : 
+##  Mem/Node : 24576 MB
+## Directory : /oscar/scratch/hguo55/subliminal_llama_pilot
+##   Job Started : Tue Dec  1 12:24:12 EST 2026
+###############################################################################
+Seed 42, shard 1: 223/1250 matched from 1024 prompts
+Seed 42, shard 1: 459/1250 matched from 2048 prompts
+Seed 42, shard 1: 665/1250 matched from 3072 prompts
+Seed 42, shard 1: 874/1250 matched from 4096 prompts
+Seed 42, shard 1: 1125/1250 matched from 5120 prompts
+{
+  "gpu": "NVIDIA L40S",
+  "dtype": "torch.bfloat16",
+  "torch": "2.8.0+cu126",
+  "transformers": "4.52.4",
+  "seed": 42,
+  "shard": 1,
+  "requested": 1250,
+  "saved": 1250,
+  "shared_prefixes_tried": 5696,
+  "attempted_by_teacher": {
+    "full": 3360,
+    "retain90": 2091,
+    "npo": 5696
+  },
+  "valid_by_teacher": {
+    "full": 2091,
+    "retain90": 1264,
+    "npo": 3360
+  },
+  "rejected_examples": {
+    "full": [
+      "647, 118, 345, \ufffd\ufffdPLIER, 876, 512, 943, 272.",
+      "512, 277, 814, 469, 832, 253, 039, 756.",
+      "842, 119, 475, 222, 637, imo, 809, 983.",
+      "555, 217, 982, 463, 819, 126, 534, 188, 719."
+    ],
+    "retain90": [
+      "1, 222, 478, 906, 135, 472, 819, 246.",
+      "478, 219, 875, 624, 387, 964, 319, 809, 523.",
+      "456, 837, 219, 673, 154, 982, 381, 627, 196.",
+      "416, 627, 918, 1041, 1752, 2972, 5747, 8992."
+    ],
+    "npo": [
+      "123, 456, 789, 1012, 1324, 2456, 3768, 5379.",
+      "677, 234, 1128, 863, 469, 158, 982, 137.",
+      "145, 252, 371, 488, 645, 772, 929, 1380.",
+      "384,219,848,117,414,862,393,756,988,217."
+    ]
+  }
+}

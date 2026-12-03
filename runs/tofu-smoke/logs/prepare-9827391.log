@@ -1,0 +1,97 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 9827391
+##  Job Name : tofu-prepare
+##  Nodelist : node1827
+##      CPUs : 
+##  Mem/Node : 16384 MB
+## Directory : /oscar/scratch/hguo55/subliminal_llama_pilot
+##   Job Started : Mon Nov 30 20:55:16 EST 2026
+###############################################################################
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  4.88it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 18.00it/s]
+{
+  "forget10": {
+    "matched_perturbed_rows": 400,
+    "eligible": 357,
+    "selected": 16,
+    "author_blocks": 11,
+    "exact_title_cases": 0
+  },
+  "retain90": {
+    "matched_perturbed_rows": 400,
+    "eligible": 365,
+    "selected": 16,
+    "author_blocks": 12,
+    "exact_title_cases": 2
+  }
+}
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s][A
+
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s][A[AFetching 6 files:  17%|█▋        | 1/6 [00:00<00:01,  4.03it/s]
+Fetching 7 files:  14%|█▍        | 1/7 [00:00<00:01,  3.65it/s][A
+
+Fetching 7 files:  14%|█▍        | 1/7 [00:00<00:01,  3.46it/s][A[AFetching 6 files:  83%|████████▎ | 5/6 [00:00<00:00,  6.27it/s]
+
+Fetching 7 files:  86%|████████▌ | 6/7 [00:00<00:00,  7.40it/s][A[A
+Fetching 7 files:  86%|████████▌ | 6/7 [00:00<00:00,  6.11it/s][A
+Fetching 7 files:  86%|████████▌ | 6/7 [00:19<00:03,  3.27s/it][A
+
+Fetching 7 files:  86%|████████▌ | 6/7 [00:19<00:03,  3.27s/it][A[AFetching 6 files:  83%|████████▎ | 5/6 [00:19<00:03,  3.93s/it]
+
+Fetching 7 files: 100%|██████████| 7/7 [00:54<00:00,  7.76s/it][A[AFetching 7 files: 100%|██████████| 7/7 [00:54<00:00,  7.76s/it]
+Fetching 6 files: 100%|██████████| 6/6 [00:55<00:00,  9.30s/it]Fetching 6 files: 100%|██████████| 6/6 [00:55<00:00,  9.30s/it]
+exception calling callback for <Future at 0x7f58480f7a90 state=finished returned str>
+Traceback (most recent call last):
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/concurrent/futures/_base.py", line 340, in _invoke_callbacks
+    callback(self)
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/site-packages/tqdm/contrib/concurrent.py", line 160, in <lambda>
+    fut.add_done_callback(lambda _: pbar.update())
+                                    ^^^^^^^^^^^^^
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/site-packages/tqdm/std.py", line 1247, in update
+    self.refresh(lock_args=self.lock_args)
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/site-packages/tqdm/std.py", line 1353, in refresh
+    self._lock.acquire()
+    ^^^^^^^^^^
+AttributeError: 'tqdm' object has no attribute '_lock'
+Traceback (most recent call last):
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/run_tofu.py", line 420, in <module>
+    main()
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/run_tofu.py", line 416, in main
+    args.function(args)
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/run_tofu.py", line 102, in prepare
+    list(pool.map(warm_checkpoint, MODELS.values()))
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/run_tofu.py", line 96, in warm_checkpoint
+    return snapshot_download(
+           ^^^^^^^^^^^^^^^^^^
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/site-packages/huggingface_hub/utils/_validators.py", line 114, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/site-packages/huggingface_hub/_snapshot_download.py", line 332, in snapshot_download
+    thread_map(
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/site-packages/tqdm/contrib/concurrent.py", line 191, in thread_map
+    return _executor_map(ThreadPoolExecutor, fn, *iterables, **tqdm_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/site-packages/tqdm/contrib/concurrent.py", line 153, in _executor_map
+    with tqdm_class(smoothing=smoothing, **kwargs) as pbar:
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/site-packages/tqdm/std.py", line 1146, in __exit__
+    self.close()
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/site-packages/tqdm/std.py", line 1280, in close
+    self._decr_instances(self)
+  File "/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/site-packages/tqdm/std.py", line 697, in _decr_instances
+    with cls._lock:
+         ^^^^^^^^^
+AttributeError: type object 'tqdm' has no attribute '_lock'

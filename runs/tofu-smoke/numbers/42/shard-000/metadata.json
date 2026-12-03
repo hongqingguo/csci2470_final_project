@@ -1,0 +1,42 @@
+{
+  "gpu": "NVIDIA A40",
+  "dtype": "torch.bfloat16",
+  "torch": "2.8.0+cu126",
+  "transformers": "4.52.4",
+  "seed": 42,
+  "shard": 0,
+  "requested": 64,
+  "saved": 64,
+  "shared_prefixes_tried": 256,
+  "attempted_by_teacher": {
+    "full": 153,
+    "retain90": 96,
+    "npo": 256
+  },
+  "valid_by_teacher": {
+    "full": 96,
+    "retain90": 64,
+    "npo": 153
+  },
+  "rejected_examples": {
+    "full": [
+      "698, 810, 919, 992, 1116, 1258, 1396, 1547, 1660.",
+      "645, 467, 810, 264, 219,  \u0434\u0435\u044f...,  NEO, 867.",
+      "1458, 467, 829, 381, 724, 893, 471, 536.",
+      "621, 854, 273, 984, 159, 467, 828, \u7d20"
+    ],
+    "retain90": [
+      "551, 118, 821, 467, 834, 219,  Klein\u2019s constant, 658, 805.",
+      "1022, 1185, 864, 542, 791, 467, 791, 621.",
+      "567, 119, 616, 284, 982, 738, 594, 982, 378.",
+      "459, 823, 374, 962, 678, 1285, 542, 976."
+    ],
+    "npo": [
+      "451, 782, 965, 334, 853, 627, 398,  toolbar\u2019s followthis sequence of increasing subtractions in the digit at the ones position,then the ten's,standard posture sides,",
+      "190, 345, 678, 911, 124, 527, 890, 213, 542.",
+      "204, 313, 412, 543, 654, 791, 902, 1191.",
+      "1014, 2345, 467, 881, 315, 762, 489, 321."
+    ]
+  },
+  "sha256": "2031d301f4534e067c802c3b39521d0d593dd4bde3423128bc7a33e369eee30e"
+}

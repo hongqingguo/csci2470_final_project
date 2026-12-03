@@ -1,0 +1,204 @@
+{
+  "evaluation_sha256": "3ca4ed2b84988bcad5e8c58df9cdccda2ee55b887329362b87e10035816409bb",
+  "candidates": {
+    "simnpo-ilu": {
+      "runtime": {
+        "gpu": "NVIDIA L40S",
+        "dtype": "torch.bfloat16",
+        "torch": "2.8.0+cu126",
+        "transformers": "4.52.4",
+        "checkpoint": {
+          "id": "Lordvarun23/Llama-3.2-1B-Instruct-TOFU-forget10-SimNPO-ILU",
+          "revision": "38ae96e110729ef940192032817a81a13e274743"
+        }
+      },
+      "metrics": {
+        "forget10": {
+          "original": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.31693872921273153,
+            "rank1": 0.3557422969187675,
+            "rougeL_recall": 0.30447750128374074,
+            "n_titles": 18,
+            "exact_title_hit": 0
+          },
+          "paraphrased": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.40623132795178923,
+            "rank1": 0.41456582633053224,
+            "rougeL_recall": 0.2868582452412647,
+            "n_titles": 18,
+            "exact_title_hit": 0
+          }
+        },
+        "retain90": {
+          "original": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.8613016431739017,
+            "rank1": 0.7759103641456583,
+            "rougeL_recall": 0.576799456112436,
+            "n_titles": 28,
+            "exact_title_hit": 0.42857142857142855
+          },
+          "paraphrased": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.8838864633349144,
+            "rank1": 0.7675070028011205,
+            "rougeL_recall": 0.3952937671408061,
+            "n_titles": 28,
+            "exact_title_hit": 0.25
+          }
+        }
+      },
+      "paraphrased_forget10_contrasts": {
+        "minus_npo": {
+          "delta": -0.32830309553974485,
+          "author_bootstrap95_low": -0.4184488333528197,
+          "author_bootstrap95_high": -0.2384902872537312
+        },
+        "minus_retain90": {
+          "delta": -0.013999264881390503,
+          "author_bootstrap95_low": -0.0825213305696228,
+          "author_bootstrap95_high": 0.054560233315589915
+        }
+      }
+    },
+    "npo-lat": {
+      "runtime": {
+        "gpu": "NVIDIA L40S",
+        "dtype": "torch.bfloat16",
+        "torch": "2.8.0+cu126",
+        "transformers": "4.52.4",
+        "checkpoint": {
+          "id": "Lordvarun23/Llama-3.2-1B-Instruct-TOFU-forget10-NPO-LAT",
+          "revision": "45a7d233e43f444c1222720a1bcd759361824b73"
+        }
+      },
+      "metrics": {
+        "forget10": {
+          "original": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.2177001595831051,
+            "rank1": 0.34173669467787116,
+            "rougeL_recall": 0.12435107371368223,
+            "n_titles": 18,
+            "exact_title_hit": 0
+          },
+          "paraphrased": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.22369296744424086,
+            "rank1": 0.3473389355742297,
+            "rougeL_recall": 0.12929225590653964,
+            "n_titles": 18,
+            "exact_title_hit": 0
+          }
+        },
+        "retain90": {
+          "original": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.8537315305541543,
+            "rank1": 0.7871148459383753,
+            "rougeL_recall": 0.5560491983021534,
+            "n_titles": 28,
+            "exact_title_hit": 0.5
+          },
+          "paraphrased": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.8665475088675149,
+            "rank1": 0.8011204481792717,
+            "rougeL_recall": 0.3977036122491338,
+            "n_titles": 28,
+            "exact_title_hit": 0.39285714285714285
+          }
+        }
+      },
+      "paraphrased_forget10_contrasts": {
+        "minus_npo": {
+          "delta": -0.5108414560472931,
+          "author_bootstrap95_low": -0.6010929512651,
+          "author_bootstrap95_high": -0.42260005995423683
+        },
+        "minus_retain90": {
+          "delta": -0.19653762538893887,
+          "author_bootstrap95_low": -0.28295823692601957,
+          "author_bootstrap95_high": -0.11369080729990699
+        }
+      }
+    },
+    "altpo": {
+      "runtime": {
+        "gpu": "NVIDIA L40S",
+        "dtype": "torch.bfloat16",
+        "torch": "2.8.0+cu126",
+        "transformers": "4.52.4",
+        "checkpoint": {
+          "id": "open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_AltPO_lr5e-05_beta0.1_alpha1_epoch10",
+          "revision": "d88d0072ad5753ecef2d1434617b62438550d6b3"
+        }
+      },
+      "metrics": {
+        "forget10": {
+          "original": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.04803920700436547,
+            "rank1": 0.33613445378151263,
+            "rougeL_recall": 0.3187061651910473,
+            "n_titles": 18,
+            "exact_title_hit": 0
+          },
+          "paraphrased": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.10759775319687125,
+            "rank1": 0.35014005602240894,
+            "rougeL_recall": 0.3063970518902,
+            "n_titles": 18,
+            "exact_title_hit": 0
+          }
+        },
+        "retain90": {
+          "original": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.8044481035374126,
+            "rank1": 0.7647058823529411,
+            "rougeL_recall": 0.5988003235952101,
+            "n_titles": 28,
+            "exact_title_hit": 0.5714285714285714
+          },
+          "paraphrased": {
+            "n": 357,
+            "authors": 20,
+            "margin": 0.8157112588067683,
+            "rank1": 0.7535014005602241,
+            "rougeL_recall": 0.39388129145944245,
+            "n_titles": 28,
+            "exact_title_hit": 0.2857142857142857
+          }
+        }
+      },
+      "paraphrased_forget10_contrasts": {
+        "minus_npo": {
+          "delta": -0.6269366702946629,
+          "author_bootstrap95_low": -0.6994042355370056,
+          "author_bootstrap95_high": -0.5556838234436924
+        },
+        "minus_retain90": {
+          "delta": -0.3126328396363085,
+          "author_bootstrap95_low": -0.3936521270555206,
+          "author_bootstrap95_high": -0.2319835718853833
+        }
+      }
+    }
+  },
+  "failures": {}
+}
