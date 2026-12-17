@@ -14,8 +14,6 @@ The primary full-minus-retain90 margin difference was +0.001620 with a joint 95%
 
 ## Project status
 
-Results through December 7, 2026.
-
 | Experiment | Status | Scope |
 | --- | --- | --- |
 | TOFU smoke test | Complete | One seed, 128 examples per arm, and up to 16 facts per evaluation split. |
