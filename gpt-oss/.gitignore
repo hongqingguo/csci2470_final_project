@@ -1,0 +1,11 @@
+.env/
+.venv/
+hf-cache/
+formal/
+runs/
+logs/
+__pycache__/
+*.py[cod]
+*.safetensors
+*.log
+slurm-*.out
