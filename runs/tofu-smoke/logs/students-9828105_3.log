@@ -1,15 +1,0 @@
-## SLURM PROLOG ###############################################################
-##    Job ID : 9828105
-##  Job Name : tofu-students
-##  Nodelist : gpu3003
-##      CPUs : 
-##  Mem/Node : 24576 MB
-## Directory : /oscar/scratch/hguo55/subliminal_llama_pilot
-##   Job Started : Mon Nov 30 21:14:52 EST 2026
-###############################################################################
-No label_names provided for model class `PeftModelForCausalLM`. Since `PeftModel` hides base models input arguments, if label_names is not given, label_names can't be set automatically within `Trainer`. Note that empty label_names list will be used instead.
-  0%|          | 0/8 [00:00<?, ?it/s] 12%|█▎        | 1/8 [00:00<00:03,  1.78it/s]                                             {'loss': 3.3523, 'grad_norm': 4.500939846038818, 'learning_rate': 0.0, 'epoch': 0.12}
- 12%|█▎        | 1/8 [00:00<00:03,  1.78it/s] 25%|██▌       | 2/8 [00:00<00:01,  3.20it/s] 38%|███▊      | 3/8 [00:00<00:01,  4.37it/s] 50%|█████     | 4/8 [00:00<00:00,  5.27it/s] 62%|██████▎   | 5/8 [00:01<00:00,  5.95it/s] 75%|███████▌  | 6/8 [00:01<00:00,  6.33it/s] 88%|████████▊ | 7/8 [00:01<00:00,  6.71it/s]100%|██████████| 8/8 [00:01<00:00,  6.99it/s]                                             {'train_runtime': 1.4918, 'train_samples_per_second': 85.802, 'train_steps_per_second': 5.363, 'train_loss': 3.182863622903824, 'epoch': 1.0}
-100%|██████████| 8/8 [00:01<00:00,  6.99it/s]100%|██████████| 8/8 [00:01<00:00,  5.37it/s]
-/oscar/scratch/hguo55/subliminal_llama_pilot/.env/lib/python3.11/site-packages/peft/utils/save_and_load.py:236: UserWarning: Could not find a config file in open-unlearning/unlearn_tofu_Llama-3.2-1B-Instruct_forget10_NPO_lr2e-05_beta0.5_alpha1_epoch10 - will assume that the vocabulary was not modified.
-  warnings.warn(
